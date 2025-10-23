@@ -1,0 +1,4 @@
+[debug] [unique-value-test] Classpath dependencies List()
+[debug] [unique-value-test] Dependencies from configurations List(unique-value)
+[debug] Bloop wrote the configuration of project 'unique-value-test' to 'C:\Users\yuram\Desktop\Лабы\Большие данные\unique-value\.bloop\unique-value-test.json'
+[success] Generated .bloop\unique-value-test.json
